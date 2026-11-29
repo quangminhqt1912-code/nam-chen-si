@@ -1,0 +1,7 @@
+# Thư mục cache của Godot 4
+.godot/
+
+# File build và export
+*.exe
+*.apk
+*.pck
