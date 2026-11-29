@@ -27,7 +27,7 @@ transform = Transform3D(-0.9362705, 0.0041605956, 0.0049098893, 0.003504297, 1.1
 shape = SubResource("BoxShape3D_orua6")
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1593284219]
-transform = Transform3D(0.9990597, -0.043352943, 0.00050705543, -0.022363434, -0.505271, 0.8626709, -0.037143122, -0.86187106, -0.5057655, 19.393124, 15.992773, 22.476372)
+transform = Transform3D(0.37422147, 0.45729086, -0.8067486, 0.92659515, -0.21923344, 0.30554548, -0.037143122, -0.86187106, -0.5057655, 19.393124, 15.992773, 22.476372)
 
 [node name="CharacterBody3D" type="CharacterBody3D" parent="." unique_id=466629943]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 2.991301, 0, 2.4787989)
@@ -42,5 +42,5 @@ transform = Transform3D(-0.9362705, 0.0041605956, 0.0049098893, 0.003504297, 1.1
 shape = SubResource("BoxShape3D_jpyye")
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=174522661]
-transform = Transform3D(-0.62451357, 0, -0.78101397, 0, 1, 0, 0.78101397, 0, -0.62451357, 1.5571313, 3.5150628, 1.7214918)
+transform = Transform3D(-0.3328303, 0.6398451, -0.69269216, 0.32997423, 0.7671567, 0.5500798, 0.88336927, -0.045487348, -0.46646532, 1.5571313, 3.5150628, 1.7214918)
 fov = 49.250916
