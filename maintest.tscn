@@ -5,6 +5,9 @@
 [sub_resource type="BoxMesh" id="BoxMesh_jpyye"]
 size = Vector3(63.92562, 0.42041016, 64.364426)
 
+[sub_resource type="BoxMesh" id="BoxMesh_o88mx"]
+size = Vector3(37.081154, 1.496582, 0.1977539)
+
 [sub_resource type="BoxShape3D" id="BoxShape3D_orua6"]
 size = Vector3(68.34566, 0.33447266, 64.264694)
 
@@ -14,9 +17,6 @@ size = Vector3(1.855, 3.212, 2.524)
 [sub_resource type="BoxShape3D" id="BoxShape3D_jpyye"]
 size = Vector3(1.855, 2.8203554, 2.524)
 
-[sub_resource type="BoxMesh" id="BoxMesh_o88mx"]
-size = Vector3(64.25235, 1.496582, 0.1977539)
-
 [node name="Node3D" type="Node3D" unique_id=201241367]
 
 [node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1419897269]
@@ -24,6 +24,10 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 31.93687, -0.28979492, 31.682
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="StaticBody3D" unique_id=306962127]
 mesh = SubResource("BoxMesh_jpyye")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="StaticBody3D/MeshInstance3D" unique_id=962491602]
+transform = Transform3D(0.0129938135, -0.03250184, 1.007001, -0.0014478303, 1.3365877, 0.02451209, -1.001751, -0.0023512691, 0.012999797, -16.23576, 1.2107382, 14.09874)
+mesh = SubResource("BoxMesh_o88mx")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=408395743]
 transform = Transform3D(-0.9362705, 0.0041605956, 0.0049098893, 0.003504297, 1.1126103, 0.00064515043, -0.0046206904, 0.00074236933, -0.99437666, -0.107881546, -0.10947111, -0.10019493)
@@ -50,5 +54,5 @@ current = true
 fov = 49.250916
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="Camera3D" unique_id=1075304083]
-transform = Transform3D(0.827853, -0.08847609, 0.56341565, 0.05999345, 1.333989, 0.029800497, -0.56099916, 0.012099352, 0.83456326, 16.372847, -1.1818202, -29.179918)
+transform = Transform3D(0.82786113, -0.08847639, 0.56341565, 0.059993956, 1.3339994, 0.029800497, -0.5610014, 0.012099449, 0.83456326, 0.2013371, -2.3537493, -18.221207)
 mesh = SubResource("BoxMesh_o88mx")
