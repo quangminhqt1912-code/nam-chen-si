@@ -12,17 +12,18 @@ size = Vector3(37.081154, 1.496582, 0.1977539)
 size = Vector3(68.34566, 0.33447266, 64.264694)
 
 [sub_resource type="BoxMesh" id="BoxMesh_orua6"]
-size = Vector3(1.855, 3.212, 2.524)
+size = Vector3(5.3347263, 3.212, 2.524)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_jpyye"]
-size = Vector3(1.855, 2.8203554, 2.524)
+size = Vector3(5.681406, 2.8203554, 2.524)
 
 [node name="Node3D" type="Node3D" unique_id=201241367]
 
 [node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1419897269]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 31.93687, -0.28979492, 31.682213)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 31.93687, -0.22966862, 31.682213)
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="StaticBody3D" unique_id=306962127]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.692, 1.075, -0.206)
 mesh = SubResource("BoxMesh_jpyye")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="StaticBody3D/MeshInstance3D" unique_id=962491602]
@@ -30,27 +31,34 @@ transform = Transform3D(0.0129938135, -0.03250184, 1.007001, -0.0014478303, 1.33
 mesh = SubResource("BoxMesh_o88mx")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=408395743]
-transform = Transform3D(-0.9362705, 0.0041605956, 0.0049098893, 0.003504297, 1.1126103, 0.00064515043, -0.0046206904, 0.00074236933, -0.99437666, -0.107881546, -0.10947111, -0.10019493)
+transform = Transform3D(-0.9362705, 0.0041605956, 0.0049098893, 0.003504297, 1.1126103, 0.00064515043, -0.0046206904, 0.00074236933, -0.99437666, -2.6917, 1.074586, -0.2056694)
 shape = SubResource("BoxShape3D_orua6")
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1593284219]
 transform = Transform3D(0.37422147, 0.45729086, -0.8067486, 0.92659515, -0.21923344, 0.30554548, -0.037143122, -0.86187106, -0.5057655, 19.393124, 15.992773, 22.476372)
+light_color = Color(0.8394505, 0.8371271, 0, 1)
+light_energy = 2.206
 
 [node name="CharacterBody3D" type="CharacterBody3D" parent="." unique_id=466629943]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 2.991301, 0, 2.4787989)
 script = ExtResource("1_32u8w")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="CharacterBody3D" unique_id=1727508088]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.9874095, 1.5567186, 1.4865739, 1.489346)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.9874095, -0.17412376, 1.4865739, 1.4965477)
 mesh = SubResource("BoxMesh_orua6")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="CharacterBody3D" unique_id=1983055856]
-transform = Transform3D(-0.9362705, 0.0041605956, 0.0049098893, 0.003504297, 1.1126103, 0.00064515043, -0.0046206904, 0.00074236933, -0.99437666, 1.5466236, 1.4947245, 1.4918388)
+transform = Transform3D(-0.9362705, 0.0041605956, 0.0049098893, 0.003504297, 1.1126103, 0.00064515043, -0.0046206904, 0.00074236933, -0.99437666, -0.17236114, 1.501429, 1.4829984)
 shape = SubResource("BoxShape3D_jpyye")
 
+<<<<<<< Updated upstream
 [node name="Camera3D" type="Camera3D" parent="." unique_id=174522661]
 transform = Transform3D(-0.56907463, -0.0083475625, -0.8222435, -0.049707413, 0.9984691, 0.024265897, 0.820782, 0.054680645, -0.5686185, 1.5571313, 3.5150628, 1.7214918)
 current = true
+=======
+[node name="Camera3D" type="Camera3D" parent="CharacterBody3D" unique_id=174522661]
+transform = Transform3D(0.95268416, -0.059414968, 0.29809856, -0.008509675, 0.9751122, 0.22154853, -0.30384287, -0.21360247, 0.92846835, 1.06903, 5.843898, 1.854435)
+>>>>>>> Stashed changes
 fov = 49.250916
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="Camera3D" unique_id=1075304083]
